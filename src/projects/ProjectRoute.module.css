@@ -1,0 +1,10 @@
+.route, .projectPage { min-height: 62vh; padding: 80px 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.eyebrow { margin: 0; color: #8c989f; font-size: 9px; font-weight: 650; letter-spacing: .15em; }
+.route h1 { margin: 24px 0 18px; color: #edf2f4; font-size: clamp(45px, 7vw, 82px); font-weight: 500; line-height: .98; letter-spacing: -.075em; }
+.route h1 span { color: #9ac8d9; }
+.copy { margin: 0; color: #8c989f; font-size: 12px; line-height: 1.8; }
+.route a, .projectTop a { margin-top: 28px; color: #b8c2c8; font-size: 9px; font-weight: 650; letter-spacing: .14em; text-decoration: none; }
+.projectTop { width: 100%; display: flex; justify-content: space-between; align-items: center; }
+.projectTop a { margin: 0; }
+.projectTop span, .loading { color: #9ac8d9; font-size: 9px; letter-spacing: .12em; }
+.loading { padding: 70px 0; }
