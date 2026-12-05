@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "figma-railway-studio",
+  "version": "0.1.0",
+  "description": "A creative development workflow for translating approved Figma designs into responsive, animated web projects and publishing them to an existing Railway stand.",
+  "author": {
+    "name": "Creative Development Stand"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Figma × Railway Studio",
+        "shortDescription": "Figma to Railway workflow",
+        "longDescription": "Analyze Figma designs, propose creative directions, build approved experiences in React, Vite, and TypeScript, review them locally, and publish approved versions to an existing Railway service.",
+        "developerName": "Creative Development Stand",
+        "category": "Developer Tools",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Analyze this Figma design and propose creative directions.",
+          "Implement the approved Figma direction locally and review it.",
+          "Deploy the approved stand update to the existing Railway service."
+        ]
+      },
+      "apps": "./.app.json"
+    }
+  }
+}
