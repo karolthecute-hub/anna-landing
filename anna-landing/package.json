@@ -1,0 +1,16 @@
+{
+  "name": "bravery-anna-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static BrAVery landing page served by Express for Railway",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "express": "^5.1.0"
+  }
+}
